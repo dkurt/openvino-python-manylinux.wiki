@@ -1,5 +1,8 @@
 ## Releases Changelog
 
+### 2021.2.3
+* Fixed ONNX models import on Windows
+
 ### 2021.2.2
 * Released Model Optimizer: https://pypi.org/project/experimental-openvino-python-mo
 
